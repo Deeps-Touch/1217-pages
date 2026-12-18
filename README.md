@@ -67,3 +67,10 @@ SHOTS-SOURCES.md    每张截图的来源与重拍方式
 工具截图里任务分配台、调休排班的真实姓名只在浏览器 DOM 中被替换为「成员」，截图内不再包含真实姓名；各项目的线上页面没有修改。截图是 2026.12.19 的真实版本状态，以后项目更新后可重拍。没有收录私有仓库或不上 Pages 的命令行工具。
 
 仅个人 / 作品索引使用；各页面所含车型、角色、字体与素材权利归各自权利人。
+
+## 已部署记录（2026-12-19）
+
+- 仓库：https://github.com/Deeps-Touch/1217-pages （public，main）。Pages legacy 从 main 根目录发布，内置 `.nojekyll`，状态 `built`。
+- 哈希：站点首部署为 `1217-pages` commit `e8577906`；完整文件可在仓库 `app.js`、`style.css`、`assets/images/` 查看。正文 36 张截图 × 8 页。
+- 线上测试：`HUB_URL=https://deeps-touch.github.io/1217-pages/` 的 Playwright 桌面 / 手机测试通过，36 张演示图全部加载、筛选 / 搜索 / 空态 / 键盘 / 回环 / 关闭恢复均可；0 console error、0 HTTP ≥ 400。
+- 本次抓拍与测试过程中修正了截图隐私问题：公开图里的任务台 / 排班人员名已用「成员」匿名化，未提交原始含姓名图片。`reports/` 的抓拍原始 PNG 和工具脚本不上线。
