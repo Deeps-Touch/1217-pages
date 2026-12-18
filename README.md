@@ -76,3 +76,11 @@ SHOTS-SOURCES.md    每张截图的来源与重拍方式
 - 哈希：站点首部署为 `1217-pages` commit `e8577906`；完整文件可在仓库 `app.js`、`style.css`、`assets/images/` 查看。正文 42 张截图 × 10 页。
 - 线上测试：`HUB_URL=https://deeps-touch.github.io/1217-pages/` 的 Playwright 桌面 / 手机测试通过，42 张演示图全部加载、筛选 / 搜索 / 空态 / 键盘 / 回环 / 关闭恢复均可；0 console error、0 HTTP ≥ 400。
 - 本次抓拍与测试过程中修正了截图隐私问题：公开图里的任务台 / 排班人员名已用「成员」匿名化，未提交原始含姓名图片。`reports/` 的抓拍原始 PNG 和工具脚本不上线。
+
+## 最终核对（2026-12-19 04:16）
+
+- 再次通过 GitHub 账号仓库列表核对，发现此前只读取第一页而漏列的两个公开 Pages：`xiaofeiyu`（小肥鱼档案馆）、`jiangxi-kig-memorial`（江西kig娃群喵 · 赛博墓碑）。已补入 09、10 两张卡片、各 3 张真实截图与「档案 · 纪念」筛选，最终 **10 个公开 Pages / 42 张截图**。
+- 10 个仓库里带 Pages 的都已收录；剩下 5 个仓库为 private 或没有 Pages（`video-slicer`、`bili-downloader`、`xiaofeiyu-backup`、`AntCut-`，以及无 Pages 的其它非公开项目）。
+- 最终线上 `https://deeps-touch.github.io/1217-pages/`：10 个项目链接 200，42 张演示帧全加载；`档案·纪念` 筛选 = 2；搜「小肥鱼」= 2（xiaofeiyu、jiangxi-kig），搜「蜡烛」= 1（jiangxi-kig）；0 console errors；手机 390 宽无横向溢出。线上 `app.js` 含 10 条项目、42 个 `img:` 引用。
+- 线上已验证 `garage-1217-full` 的深链 `#/cars?car=aito-m7&scene=studio&seat=driver` 首次加载直接进入座舱，且 YU7 修复版已生效（截图 full-yu7.png 为线上抓拍）。
+- 观察到真实在线状态：任务分配站被当天的演示使用后若下次访问者浏览器有自己的 localStorage，不会看到本机演示的分配（各人浏览器独立）。公开截图的姓名匿名化仅用于演示展示，不修改他们的站点。
