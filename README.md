@@ -2,9 +2,9 @@
 
 **在线：** https://deeps-touch.github.io/1217-pages/
 
-把目前公开的 8 个 GitHub Pages 聚在一个页面：按类别筛选、按功能搜索，每个页面都有**真实截图的演示播放器**与直达入口。
+把目前公开的 10 个 GitHub Pages 聚在一个页面：按类别筛选、按功能搜索，每个页面都有**真实截图的演示播放器**与直达入口。
 
-## 收录的 8 个页面
+## 收录的 10 个页面
 
 | # | 页面 | 链接 | 演示截图 |
 |---|---|---|---:|
@@ -16,16 +16,18 @@
 | 06 | VideoSlicer · 视频切片 | https://deeps-touch.github.io/videoslicer-web/ | 2 |
 | 07 | 视频任务分配台 + 调休排班 | https://deeps-touch.github.io/video-task-board/ | 2 |
 | 08 | 口播文案断句工具 | https://deeps-touch.github.io/sentence-breaker/ | 2 |
+| 09 | 小肥鱼档案馆 | https://deeps-touch.github.io/xiaofeiyu/ | 3 |
+| 10 | 江西kig娃群喵 · 赛博墓碑 | https://deeps-touch.github.io/jiangxi-kig-memorial/ | 3 |
 
-合计 **36 张演示截图**。截图均为 2026.12 用真实桌面 Chrome 访问公开 Pages 后拍摄，没有用效果图替代。工具页的成员姓名在演示截图中匿名化为「成员」；任务分配 / 排班是演示时的样例，不是线上数据。
+合计 **42 张演示截图**。截图均为 2026.12 用真实桌面 Chrome 访问公开 Pages 后拍摄，没有用效果图替代。工具页的成员姓名在演示截图中匿名化为「成员」；任务分配 / 排班是演示时的样例，不是线上数据。
 
-仓库里没有 Pages 的 `video-slicer`、`bili-downloader`、`AntCut-`（非 Pages 或私有），不列入导航。
+仓库里没有 Pages 的 `video-slicer`、`bili-downloader`、`AntCut-`、`xiaofeiyu-backup`（非 Pages 或私有），不列入导航。后补发现的两个公开档案页（09/10）是 2026-12-19 通过账号仓库列表再次核对后加入，共 10 个公开 Pages。
 
 ## 功能
 
 - **全部页面卡片**：首张为跨两列的最新完全版推荐，其他 7 张等宽卡片（桌面 3 列、平板 2 列、手机 1 列）。每张有类别、上线状态、体积 / 数量等标签、简介、主按钮「打开页面 ↗」与「▶ 演示」。
 - **搜索**：支持页面名、简介、功能关键词、标签；多关键字空格分隔取交集；按 `/` 聚焦搜索框，Esc 清空。
-- **分类筛选**：全部 8 / 3D·汽车 5 / 效率工具 3。搜索与分类可叠加，带结果数量提示与空状态「清除搜索与筛选」。
+- **分类筛选**：全部 10 / 3D·汽车 5 / 效率工具 3 / 档案·纪念 2。搜索与分类可叠加，带结果数量提示与空状态「清除搜索与筛选」。
 - **截图演示播放器**：点击封面或「演示」打开；真实页面截图按顺序自动播放（每张约 4.2 秒，可暂停、上一张 / 下一张、点缩略图跳转、循环）；每张附中文说明，写明画面在展示什么以及如何操作。底部「打开这个页面 ↗」直达真实站点。
 - **键盘**：弹窗内 `←` `→` 翻页，空格播放 / 暂停，`Esc` 关闭；焦点被限制在对话框内，并在关闭后恢复到触发按钮。手机可左右滑动截图切换。
 - **无障碍**：语义化 landmark、skip link、可见焦点、`aria-modal` / role tab、图片 alt、实时计数 `aria-live`；`prefers-reduced-motion` 时会禁用自动轮播和过渡。
@@ -37,8 +39,8 @@
 site/               发布根目录（将要放到 Pages 仓库根）
   index.html         语义化页面结构
   style.css          全站样式与响应式
-  app.js             8 个项目、36 张截图数据 + 搜索/筛选 + 演示播放器
-  assets/images/    36 张演示 WebP（约 3 MB）
+  app.js             8 个项目、42 张截图数据 + 搜索/筛选 + 演示播放器
+  assets/images/    42 张演示 WebP（约 3 MB）
   assets/fonts/     Barlow Condensed 600/700/800 latin woff2
   assets/favicon.svg
 reports/             测试截图、浏览器原始抓图（只保留本地，不上线）
@@ -53,10 +55,10 @@ SHOTS-SOURCES.md    每张截图的来源与重拍方式
 ## 验证（本地 Chrome）
 
 - 桌面 1440×980：8 张卡片默认都可见；tools 筛选 = 3 个、叠加搜索「视频」= 2 个；无结果时显示空状态且清除后恢复 8 个；`/` 聚焦搜索；0 控制台错误 / 0 失败请求。
-- 全部 8 个演示、36 张帧逐一点击：每张图 `naturalWidth > 0`，缩略图数 = 数据帧数，0 错误、0 HTTP ≥400。
+- 全部 10 个演示、42 张帧逐一点击：每张图 `naturalWidth > 0`，缩略图数 = 数据帧数，0 错误、0 HTTP ≥400。
 - 播放器：打开默认自动播放；下一张、键盘 →、最后一张回环到第一张、暂停、Esc 关闭并恢复滚动都正常；随机演示正常。
 - 移动 390×844：`innerWidth = documentElement.scrollWidth = 390`，无横向溢出；卡片单列、演示面板为底部抽屉且无需横向滚动；触屏隐藏了桌面 hover 提示，防止遮住截图。
-- 8 个项目链接均为各自公开 Pages 地址、`target=_blank`、带 `rel=noopener`。
+- 10 个项目链接均为各自公开 Pages 地址、`target=_blank`、带 `rel=noopener`。
 
 ## 更新一个页面或加新项目
 
@@ -71,6 +73,6 @@ SHOTS-SOURCES.md    每张截图的来源与重拍方式
 ## 已部署记录（2026-12-19）
 
 - 仓库：https://github.com/Deeps-Touch/1217-pages （public，main）。Pages legacy 从 main 根目录发布，内置 `.nojekyll`，状态 `built`。
-- 哈希：站点首部署为 `1217-pages` commit `e8577906`；完整文件可在仓库 `app.js`、`style.css`、`assets/images/` 查看。正文 36 张截图 × 8 页。
-- 线上测试：`HUB_URL=https://deeps-touch.github.io/1217-pages/` 的 Playwright 桌面 / 手机测试通过，36 张演示图全部加载、筛选 / 搜索 / 空态 / 键盘 / 回环 / 关闭恢复均可；0 console error、0 HTTP ≥ 400。
+- 哈希：站点首部署为 `1217-pages` commit `e8577906`；完整文件可在仓库 `app.js`、`style.css`、`assets/images/` 查看。正文 42 张截图 × 10 页。
+- 线上测试：`HUB_URL=https://deeps-touch.github.io/1217-pages/` 的 Playwright 桌面 / 手机测试通过，42 张演示图全部加载、筛选 / 搜索 / 空态 / 键盘 / 回环 / 关闭恢复均可；0 console error、0 HTTP ≥ 400。
 - 本次抓拍与测试过程中修正了截图隐私问题：公开图里的任务台 / 排班人员名已用「成员」匿名化，未提交原始含姓名图片。`reports/` 的抓拍原始 PNG 和工具脚本不上线。

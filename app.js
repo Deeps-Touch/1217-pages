@@ -129,6 +129,35 @@
         { img: 'sentence-result.webp', title: '实际示例 · 91 字断成 7 行', text: '填入一段电车口播示例并点「断句」，得到 7 行、84 字的真实结果，每行标注字数并可插入上一行、删除或继续手动调整。' },
       ],
     },
+    {
+      slug: 'xiaofeiyu', index: '09', category: 'archive', catLabel: '档案 · 社区', status: '已上线', flag: '',
+      name: '小肥鱼档案馆', subtitle: 'XIAOFEIYU ARCHIVE · 蓝色大鲸鱼',
+      url: 'https://deeps-touch.github.io/xiaofeiyu/',
+      desc: '住在小服务器里的蓝色大鲸鱼，每天在群里记账、写日记、做日报、收表情包。公开版收录 53 天日记、211 份群日报、218 位群友档案和 628 张表情包，可搜索、可按日期翻。',
+      tags: ['53 天日记', '211 份日报', '628 张表情包', 'DeepSeek', '每天自动更新'],
+      cover: 'xiaofeiyu-home.webp', coverAlt: '小肥鱼档案馆首页：深蓝星空背景、蓝发鲸鱼角色与六项档案馆统计',
+      search: '小肥鱼 档案馆 鲸鱼 蓝鱼 xiaofeiyu deepseek 日记 日报 表情包 群友 日历 群聊 赛博 记录 数据 bot 每日自动更新 archive',
+      frames: [
+        { img: 'xiaofeiyu-home.webp', title: '首页 · 小肥鱼档案馆', text: '深蓝星空主视觉与「每天自动更新」的档案馆。看最近一天、按日历翻、看群友榜，或者按顶部栏目去日报、表情包、群友、数据与关于。' },
+        { img: 'xiaofeiyu-diary.webp', title: '日记 · 53 篇写给群聊的记录', text: '日记页按月份列出 53 篇本鱼日记，每张卡片有日期、标题、摘要与阅读入口。公开版本自带搜索，文字来自群日常与它自己的口吻。' },
+        { img: 'xiaofeiyu-stickers.webp', title: '表情包 · 628 张表情库', text: '可搜索、按标签筛选的 628 张公开表情包，GIF 点开能动。页面说明这里是审核过的安全子集，真人照片不在此公开库。' },
+      ],
+    },
+    {
+      slug: 'jiangxi-kig', index: '10', category: 'archive', catLabel: '纪念 · 档案', status: '已上线', flag: '',
+      name: '江西kig娃群喵 · 赛博墓碑', subtitle: 'IN MEMORIAM · QQ GROUP ARCHIVE',
+      url: 'https://deeps-touch.github.io/jiangxi-kig-memorial/',
+      desc: '一个陪了大家 1604 天的 QQ 群：群聊散了后，小肥鱼把最后 53 天的 29,858 条文字、125 位说过话的群友和每日日报留了下来。可读每日日报、看群友与话题，点亮只留在本机的蜡烛。',
+      tags: ['群聊纪念', '29,858 条文字', '53 天日报', '数据可视化', '本机蜡烛', '长滚动档案'],
+      cover: 'jiangxi-kig-home.webp', coverAlt: '江西kig娃群喵赛博墓碑首页：深色纪念页、群头像与蜡烛',
+      search: '江西 kig 娃 群喵 赛博 墓碑 纪念 群聊 QQ 750989125 小肥鱼 档案 日报 蜡烛 回忆 群友 in memoriam 2022 2026',
+      frames: [
+        { img: 'jiangxi-kig-home.webp', title: '首页 · 群聊会散，记录不会', text: '深色纪念首页：2022.07.27 — 2026.12.17，1604 天、160 位成员。点一支蜡烛只会留在你的设备上；向下滚动是它的全部档案。' },
+        { img: 'jiangxi-kig-last53.webp', title: '最后的 53 天 · 数据看得见', text: '29,858 条文字、125 位说过话的群友、2,841 条图片、288,407 个字。柱状图逐日展示群友的发言量，峰值 10.30 的 1,347 条。' },
+        { img: 'jiangxi-kig-reports.webp', title: '每日群日报 · 2026.12.16', text: '左侧可以按日期选 52 份日报，右侧有当天小肥鱼的总结、聊了什么、群友说了什么、数字与话题词。原图归档只留在本地，这里是文字版。' },
+      ],
+      note: '这是一个公开纪念性档案，内容为真实群聊经审核后的摘要与统计；其中的群友昵称、聊天摘录来自该公开站本身。',
+    },
   ];
 
   const $ = (sel, root = document) => root.querySelector(sel);

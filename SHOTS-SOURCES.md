@@ -22,3 +22,11 @@
 ## 隐私
 
 公开图片不包含任务工具的真实成员姓名。原始桌面截图只留在本地 `reports/raw/`，不提交到 Pages 仓库。若看到旧缓存带出旧图，强刷（Ctrl+F5）即可。
+
+
+## 2026-12-19 追加：后补发现的两个档案页
+
+- **xiaofeiyu-home / -diary / -stickers**：公开站首页、`diary.html` 日记列表、`stickers.html` 表情库。使用 `tools/survey-newpages.cjs` 与 `survey-newpages-more.cjs` 实拍。
+- **jiangxi-kig-home / -last53 / -reports**：公开站首页、滚动到「02 53天」统计图、滚动到「03 日报」的默认日报。上述站点是真实群聊的公开纪念档案；截图沿用该公开展示内容，没有展示未公开的资料。
+
+最终为 **10 个页面、42 张截图**。所有站点重新枚举时还发现 2 个 Pages（此前仅列表前十项没出现）：均已加入。
