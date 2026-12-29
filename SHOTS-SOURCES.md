@@ -1,6 +1,6 @@
 ﻿# 截图来源、拍摄方式与重拍
 
-全部公开演示图均来自 2026.12.19 对公开 Pages 的真实桌面 Chrome 抓拍（1440×900 视口，原始 PNG 在 `reports/raw/`，仅本地）；发布用的是 `site/assets/images/*.webp`（WebP quality 78，约 60–130 KB），来自这些原图。不来自设计稿、AI 生成或静态 mock。
+首批公开演示图来自 2026.12.19 对公开 Pages 的真实桌面 Chrome 抓拍（1440×900 视口，原始 PNG 在 `reports/raw/`，仅本地）；发布用的是 `site/assets/images/*.webp`（WebP quality 78，约 60–130 KB），来自这些原图。不来自设计稿、AI 生成或静态 mock。
 
 ## 按项目的抓拍方式
 
@@ -29,4 +29,19 @@
 - **xiaofeiyu-home / -diary / -stickers**：公开站首页、`diary.html` 日记列表、`stickers.html` 表情库。使用 `tools/survey-newpages.cjs` 与 `survey-newpages-more.cjs` 实拍。
 - **jiangxi-kig-home / -last53 / -reports**：公开站首页、滚动到「02 53天」统计图、滚动到「03 日报」的默认日报。上述站点是真实群聊的公开纪念档案；截图沿用该公开展示内容，没有展示未公开的资料。
 
-最终为 **10 个页面、42 张截图**。所有站点重新枚举时还发现 2 个 Pages（此前仅列表前十项没出现）：均已加入。
+当时为 **10 个页面、42 张截图**。所有站点重新枚举时还发现 2 个 Pages（此前仅列表前十项没出现）：均已加入。
+
+## 2026-12-30 更新
+
+在独立、未登录的桌面浏览器中访问公开页面，截图编码为 1440 × 900 WebP。首次加载目录时只取封面，其余截图按需加载。带独立地址的演示帧可以直接打开对应页面，地址记录在 `app.js` 的 `frames[].href`。
+
+- **site-longtail-tit** 来自[长尾山雀](https://deeps-touch.github.io/longtail-tit/)，依次为作品库、拍摄助手、打印工作台、实物相册、报告与提示词。
+- **site-splat-atlas** 来自[浮光图册](https://deeps-touch.github.io/splat-atlas/)，含作品集、空间地图、699 电吉他夜景全景、晴空与湖面全景、工程资料。地图截图保留页面中的底图署名。
+- **site-splat-atlas-publish** 来自[发布助手](https://deeps-touch.github.io/splat-atlas/publish/)的作品与资料、仅发布工程资料两个页面。
+- **site-cutbook** 和 **site-cutbook-3dgs** 来自[视频制作手册](https://deeps-touch.github.io/cutbook/)与[现场手册](https://deeps-touch.github.io/cutbook/3dgs/)。实拍提示词库、GPT 全流程、资源下载、现场手册首页、实拍案例和经验库。
+- **xiaofeiyu** 来自[小肥鱼档案馆](https://deeps-touch.github.io/xiaofeiyu/)，本轮使用首页、日历与表情库。首页取主视觉和汇总区。
+- **site-apriltag-print-pack** 来自[打印库](https://deeps-touch.github.io/apriltag-print-pack/)，含首页、标签选择、使用说明、打印补偿。
+- **site-poster-studio** 来自[海报总览](https://deeps-touch.github.io/poster-studio/)和站内交互工作台。**site-day-meter** 来自[日度](https://deeps-touch.github.io/day-meter/)的示例总览、开销明细与购车计划。
+- **site-3DGS1224_Bird-Nest_v0.1** 和 **site-v1so-splat** 分别来自 [Bird-Nest](https://deeps-touch.github.io/3DGS1224_Bird-Nest_v0.1/) 与 [V1sO](https://deeps-touch.github.io/v1so-splat/) 的独立在线查看器，模型加载后使用原生相机控制取景。
+
+- **site-worldwalk-3d-map** 来自 [WorldWalk 实景漫游](https://deeps-touch.github.io/worldwalk-3d-map/) 同一发布版本的本地浏览器，包含天台全景、城市地图、699 夜航全景与高斯场景、地球、场景库和制作指南。

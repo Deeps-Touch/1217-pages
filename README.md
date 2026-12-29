@@ -2,7 +2,23 @@
 
 **在线：** https://deeps-touch.github.io/1217-pages/
 
-## 12.27 更新
+## 2026.12.30 更新
+
+索引收录 23 个独立站点和两个单独维护的子页面，共 25 个入口。导航站本身通过首页标志和仓库目录进入。保留原项目编号，最近更新的项目排在前面。
+
+- [长尾山雀 · 头壳工坊](https://deeps-touch.github.io/longtail-tit/) 收录转台拍摄、模型查看、打印准备和实物对照。
+- [浮光图册](https://deeps-touch.github.io/splat-atlas/) 增补空间地图、全景与工程资料，另收录 [AI 发布助手](https://deeps-touch.github.io/splat-atlas/publish/)。
+- [Cutbook](https://deeps-touch.github.io/cutbook/) 更新 GPT 全流程和资源下载，[3DGS 现场手册](https://deeps-touch.github.io/cutbook/3dgs/) 增补案例与拍摄经验。
+- [WorldWalk](https://deeps-touch.github.io/worldwalk-3d-map/) 置于快速索引首位，更新七张实拍演示和对应场景直达链接。目录合计 84 帧。小肥鱼档案馆替换过期统计与截图。AprilTag、分层海报、日度和两个 SuperSplat 查看器补充多帧实拍。
+- 公开仓库快照包含 27 个仓库，其中 24 个启用 Pages。仅展示公开 API 返回的信息，离线时仍支持筛选和搜索。
+
+### 增补作品
+
+在 `app.js` 的 `PROJECTS` 末尾追加项目并分配新编号。沿用 `auto`、`scan`、`tools` 或 `archive` 分类，在 `recent` 数组中设置推荐顺序。总数、各分类计数、演示帧数与快速索引均根据数据生成。封面与实拍图放在 `assets/images/`，文件名区分大小写。
+
+每张演示帧包含 `img`、`title`、`text`。可选的 `href` 会相对项目 `url` 解析，例如 `#map` 或 `guide.html`。没有独立链接时自动打开项目首页。截图来源见 [SHOTS-SOURCES.md](SHOTS-SOURCES.md)。
+
+## 历史版本 · 12.27
 
 已收录 22 个独立的外部 Pages 站点，以及 Cutbook 独立的 [3DGS 制作指南](https://deeps-touch.github.io/cutbook/3dgs/)。导航站自身通过页首标志和仓库目录进入。新增的 13 个入口都带页面截图，其中工位图已模糊处理。
 
